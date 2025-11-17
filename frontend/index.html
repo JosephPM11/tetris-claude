@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 TETRIS</h1>
+        </header>
+        
+        <div class="game-container">
+            <div class="game-board">
+                <canvas id="board"></canvas>
+                <div id="gameOver" class="game-over hidden">
+                    <h2>GAME OVER</h2>
+                    <p>Puntuación: <span id="finalScore">0</span></p>
+                    <button id="restartBtn">Jugar de nuevo</button>
+                </div>
+            </div>
+            
+            <div class="side-panel">
+                <div class="info-section">
+                    <h3>Puntuación</h3>
+                    <p id="score">0</p>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Nivel</h3>
+                    <p id="level">1</p>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Líneas</h3>
+                    <p id="lines">0</p>
+                </div>
+                
+                <div class="controls-info">
+                    <h3>Controles</h3>
+                    <ul>
+                        <li><strong>←/→</strong> Mover</li>
+                        <li><strong>↓</strong> Bajar rápido</li>
+                        <li><strong>↑</strong> Rotar</li>
+                        <li><strong>Espacio</strong> Hard Drop</li>
+                        <li><strong>P</strong> Pausa</li>
+                        <li><strong>R</strong> Reiniciar</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="score-section">
+            <h2>Guardar Puntuación</h2>
+            <div class="score-form">
+                <input type="text" id="player" placeholder="Tu nombre" maxlength="20">
+                <button id="saveBtn">Guardar</button>
+            </div>
+            <p id="saveMessage" class="message hidden"></p>
+        </div>
+        
+        <div class="ranking-section">
+            <div class="ranking-header">
+                <h2>🏆 Ranking Top 20</h2>
+                <button id="refresh">Actualizar</button>
+            </div>
+            <div id="ranking">
+                <p class="loading">Cargando ranking...</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
